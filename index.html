@@ -60,7 +60,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(250,248,242,.94);backdro
 .cta-row{display:flex;gap:10px;margin-top:26px}
 .btn{flex:1;text-align:center;padding:15px 0;border-radius:var(--radius);font-weight:700;font-size:.95rem}
 .btn-primary{background:#D9B76A;color:#221F17}
-.btn-ghost{border:1px solid rgba(251,249,243,.5);color:#FBF9F3}
+.btn-ghost{background:#FBF9F3;color:var(--green-deep)}
 
 section{padding:64px 0;border-top:1px solid var(--line)}
 .sec-label{font-size:.75rem;letter-spacing:.3em;color:var(--gold);font-weight:600;margin-bottom:14px}
@@ -166,15 +166,11 @@ footer .serif{font-family:'MaruBuri','Gowun Batang',serif;font-size:.95rem;color
 .ad-co{font-size:.8rem;color:#8E8574;margin-top:8px;letter-spacing:.06em}
 .ad-photo{margin-top:24px;border:1px solid #3A342B;border-radius:var(--radius);overflow:hidden;aspect-ratio:16/12}
 .ad-copy{font-size:.9rem;color:#B8AF9C;margin-top:20px;max-width:46ch}
-.ad-lines{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:22px}
-@media(min-width:600px){.ad-lines{grid-template-columns:repeat(3,1fr)}}
-.ad-line{border:1px solid #3A342B;border-radius:var(--radius);padding:14px 12px;background:#252119}
-.ad-line strong{font-family:'MaruBuri','Gowun Batang',serif;font-size:.95rem;color:#E4DCC9;display:block}
-.ad-line span{font-size:.74rem;color:#8E8574}
 .ad-cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .ad-cta{display:inline-block;text-align:center;border:1px solid #A79B84;color:#EFE9DA;font-weight:700;font-size:.88rem;padding:13px 22px;border-radius:var(--radius)}
-.ad-cta-fill{background:#C8A968;border-color:#C8A968;color:#1E1B16}
-@media(max-width:520px){.ad-cta-row{flex-direction:column}.ad-cta{width:100%}}
+.ad-cta-fill{background:#D9B76A;border-color:#D9B76A;color:#1E1B16;font-size:1.05rem;padding:18px 22px}
+.ad-kinds{margin-top:16px;font-size:.8rem;color:#9C927E;line-height:1.8}
+.ad-cta-row{flex-direction:column}.ad-cta{width:100%}
 .ad-disc{margin-top:26px;padding-top:18px;border-top:1px solid #3A342B;font-size:.72rem;color:#7C7462;line-height:1.8}
 
 .sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;background:var(--green-deep)}
@@ -206,7 +202,7 @@ footer .serif{font-family:'MaruBuri','Gowun Batang',serif;font-size:.95rem;color
     <p class="hero-sub">은마아파트 학원가 한복판, 한약사가 직접 상담하고,<br>직접 조제해 달여 드립니다.</p>
     <div class="cta-row">
       <a class="btn btn-primary" href="https://m.booking.naver.com/booking/13/bizes/1473783/items/7788114?area=pll&lang=ko&theme=place" target="_blank" rel="noopener">네이버 예약</a>
-      <a class="btn btn-ghost" href="tel:0269540850" target="_top">전화 상담</a>
+      <a class="btn btn-ghost" href="tel:0269540850" target="_top">전화 예약</a>
     </div>
   </div>
 </div>
@@ -381,7 +377,7 @@ footer .serif{font-family:'MaruBuri','Gowun Batang',serif;font-size:.95rem;color
   <div class="wrap">
     <span class="serif">아빠한약국</span>
     대표 한약사 김태관<br>
-    서울 강남구 영동대로57길 28 상가동 2층 · 02-6954-0850<br>
+    서울 강남구 영동대로57길 28 상가동 2층 · 02-6954-0850 · 010-7748-0119<br>
     © 2026 Appa Herbal Pharmacy
   </div>
 </footer>
@@ -394,22 +390,15 @@ footer .serif{font-family:'MaruBuri','Gowun Batang',serif;font-size:.95rem;color
 <section class="ad fade">
   <div class="wrap">
     <span class="ad-tag">광고 · (주)경건한</span>
-    <div class="ad-brand">경건한 고(膏) · 환(丸)</div>
-    <div class="ad-co">(주)경건한 · 식품 제조 · 판매</div>
+    <div class="ad-brand">경건한 고 · 환 · 침향환</div>
+    <div class="ad-co">(주)경건한</div>
     <figure>
       <div class="ad-photo"><img src="images/img07.jpg" alt="경건한 고 제품 진열"></div>
     </figure>
     <p class="ad-copy">직접 오래 달인 고(膏) 형태의 제품과, 정성껏 빚은 환(丸) 제품을 만듭니다. 대상별로 구성을 나누어 준비했습니다.</p>
-    <div class="ad-lines">
-      <div class="ad-line"><strong>학생용</strong></div>
-      <div class="ad-line"><strong>남성용(일반)</strong></div>
-      <div class="ad-line"><strong>여성용(일반)</strong></div>
-      <div class="ad-line"><strong>여성용(갱년기 연령 전후)</strong></div>
-      <div class="ad-line"><strong>어르신용</strong></div>
-      <div class="ad-line"><strong>부부 선물 세트</strong></div>
-    </div>
+    <p class="ad-kinds">학생용 · 남성용(일반) · 여성용(일반) · 여성용(갱년기 연령 전후) · 어르신용 · 부부 선물 세트</p>
     <div class="ad-cta-row">
-      <a class="ad-cta ad-cta-fill" href="https://mkt.shopping.naver.com/link/687f3bcc737850018e4d610e" target="_blank" rel="noopener">경건한 스토어 홈 →</a>
+      <a class="ad-cta ad-cta-fill" href="https://mkt.shopping.naver.com/link/687f3bcc737850018e4d610e" target="_blank" rel="noopener">경건한 스토어 바로 가기 →</a>
       <a class="ad-cta js-tel" href="tel:0264871119" target="_top" data-tel="02-6487-1119">제품 문의 02-6487-1119</a>
     </div>
     <div class="ad-disc">
