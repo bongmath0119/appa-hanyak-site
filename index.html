@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>아빠한약국 — 대치동 한약사가 상담·조제하는 한약국</title>
-<meta name="description" content="대치동 은마아파트 학원가, 한약사가 직접 상담하고 원내 탕전조제실에서 달여 드리는 한약국입니다. 수험생·여성·어르신 건강 상담, 네이버 예약·전화 02-6954-0850.">
+<meta name="description" content="대치동 은마아파트 학원가, 한약사가 직접 상담하고 원내 탕전실에서 달여 드리는 한약국입니다. 수험생·여성·어르신 건강 상담, 네이버 예약·전화 02-6954-0850.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="아빠한약국 — 대치동 한약국">
 <meta property="og:description" content="한약사가 직접 상담하고 원내에서 달여 드립니다. 서울 강남구 영동대로57길 28 상가동 2층">
@@ -12,6 +12,7 @@
 <meta property="og:url" content="https://appa-hanyak.netlify.app/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://hangeul.pstatic.net/hangeul_static/css/maru-buri.css">
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
@@ -42,7 +43,7 @@ a{color:inherit;text-decoration:none}
 
 header{position:sticky;top:0;z-index:50;background:rgba(250,248,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:56px}
-.logo{font-family:'Gowun Batang',serif;font-weight:700;font-size:1.05rem;letter-spacing:.14em}
+.logo{font-family:'MaruBuri','Gowun Batang',serif;font-weight:700;font-size:1.05rem;letter-spacing:.14em}
 .logo .dot{display:inline-block;width:8px;height:8px;background:var(--seal);border-radius:1px;margin-left:6px}
 .nav-call{font-size:.82rem;font-weight:600;border:1px solid var(--green);color:var(--green-deep);padding:7px 14px;border-radius:var(--radius)}
 
@@ -53,9 +54,9 @@ header{position:sticky;top:0;z-index:50;background:rgba(250,248,242,.94);backdro
 .hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,26,18,.55) 0%,rgba(30,26,18,.25) 40%,rgba(28,34,26,.9) 100%)}
 .hero-inner{position:relative;z-index:2;width:100%;padding:0 22px 44px;max-width:720px;margin:0 auto}
 .hero-eyebrow{font-size:.75rem;letter-spacing:.26em;color:#D4BE8A;font-weight:600;margin-bottom:14px}
-.hero h1{font-family:'Gowun Batang',serif;font-weight:700;color:#FBF9F3;font-size:clamp(1.9rem,8vw,2.7rem);line-height:1.45;text-shadow:0 2px 24px rgba(0,0,0,.4)}
+.hero h1{font-family:'MaruBuri','Gowun Batang',serif;font-weight:700;color:#FBF9F3;font-size:clamp(1.9rem,8vw,2.7rem);line-height:1.45;text-shadow:0 2px 24px rgba(0,0,0,.4)}
 .hero-sub{color:#DDD8CA;font-size:.92rem;max-width:32ch;margin-top:16px}
-.hero-seal{position:absolute;top:26px;right:22px;z-index:2;width:56px;height:56px;border:2.5px solid #C9503F;border-radius:3px;color:#E8A092;font-family:'Gowun Batang',serif;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:1rem;transform:rotate(-3deg);background:rgba(30,26,18,.35)}
+.hero-seal{position:absolute;top:26px;right:22px;z-index:2;width:56px;height:56px;border:2.5px solid #C9503F;border-radius:3px;color:#E8A092;font-family:'MaruBuri','Gowun Batang',serif;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:1rem;transform:rotate(-3deg);background:rgba(30,26,18,.35)}
 .cta-row{display:flex;gap:10px;margin-top:26px}
 .btn{flex:1;text-align:center;padding:15px 0;border-radius:var(--radius);font-weight:700;font-size:.95rem}
 .btn-primary{background:#D9B76A;color:#221F17}
@@ -63,14 +64,14 @@ header{position:sticky;top:0;z-index:50;background:rgba(250,248,242,.94);backdro
 
 section{padding:64px 0;border-top:1px solid var(--line)}
 .sec-label{font-size:.75rem;letter-spacing:.3em;color:var(--gold);font-weight:600;margin-bottom:14px}
-h2{font-family:'Gowun Batang',serif;font-size:1.5rem;font-weight:700;line-height:1.4;margin-bottom:18px}
+h2{font-family:'MaruBuri','Gowun Batang',serif;font-size:1.5rem;font-weight:700;line-height:1.4;margin-bottom:18px}
 .lead{color:var(--ink-soft);font-size:.95rem;max-width:52ch}
 figcaption{font-size:.74rem;color:var(--ink-soft);margin-top:8px}
 
 /* ── 네 가지 일 ── */
 .pillars{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:28px}
 .pillar{background:var(--paper);padding:24px 20px;position:relative}
-.pillar h3{font-family:'Gowun Batang',serif;font-size:1.05rem;margin-bottom:8px}
+.pillar h3{font-family:'MaruBuri','Gowun Batang',serif;font-size:1.05rem;margin-bottom:8px}
 .pillar .hanja{color:var(--gold);font-size:.8rem;letter-spacing:.2em;display:block;margin-bottom:10px}
 .pillar p{font-size:.88rem;color:var(--ink-soft)}
 @media(min-width:600px){.pillars{grid-template-columns:repeat(2,1fr)}}
@@ -83,11 +84,11 @@ figcaption{font-size:.74rem;color:var(--ink-soft);margin-top:8px}
 .area{margin-top:34px;padding-top:26px;border-top:1px solid rgba(250,248,242,.18)}
 .area:first-of-type{border-top:none;padding-top:0}
 .area-head{display:flex;align-items:baseline;gap:12px;margin-bottom:10px}
-.area-no{font-family:'Gowun Batang',serif;color:#C8B583;font-size:.85rem;letter-spacing:.1em}
-.area h3{font-family:'Gowun Batang',serif;font-size:1.25rem;color:#FAF8F2}
+.area-no{font-family:'MaruBuri','Gowun Batang',serif;color:#C8B583;font-size:.85rem;letter-spacing:.1em}
+.area h3{font-family:'MaruBuri','Gowun Batang',serif;font-size:1.25rem;color:#FAF8F2}
 .area .tagline{font-size:.85rem;color:#9BA08D;margin-bottom:14px}
 .area-item{display:flex;gap:14px;padding:12px 0;border-top:1px solid rgba(250,248,242,.1);font-size:.9rem}
-.area-item .k{font-family:'Gowun Batang',serif;color:#C8B583;white-space:nowrap;min-width:5.6em}
+.area-item .k{font-family:'MaruBuri','Gowun Batang',serif;color:#C8B583;white-space:nowrap;min-width:5.6em}
 .focus-note{margin-top:30px;font-size:.78rem;color:#9BA08D;line-height:1.7}
 
 /* ── 한약사 ── */
@@ -97,7 +98,7 @@ figcaption{font-size:.74rem;color:var(--ink-soft);margin-top:8px}
 .career{list-style:none;margin-top:20px}
 .career li{padding:10px 0;border-bottom:1px solid var(--line);font-size:.9rem;display:flex;gap:14px}
 .career .yr{color:var(--gold);font-weight:600;min-width:3.4em;font-size:.8rem;padding-top:3px}
-blockquote{font-family:'Gowun Batang',serif;font-size:1.05rem;line-height:1.8;border-left:2px solid var(--gold);padding-left:18px;color:var(--ink)}
+blockquote{font-family:'MaruBuri','Gowun Batang',serif;font-size:1.05rem;line-height:1.8;border-left:2px solid var(--gold);padding-left:18px;color:var(--ink)}
 .sign{margin-top:16px;font-size:.88rem;color:var(--ink-soft)}
 @media(min-width:600px){.director{flex-direction:row;align-items:flex-start}.director>figure,.director>div{flex:1 1 0;min-width:0}}
 
@@ -111,7 +112,7 @@ blockquote{font-family:'Gowun Batang',serif;font-size:1.05rem;line-height:1.8;bo
 @media(min-width:600px){.fac-grid{grid-template-columns:1.05fr 1fr;align-items:start}.fac-grid .sq{grid-template-columns:1fr}}
 .steps{margin-top:38px}
 .step{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
-.step-no{font-family:'Gowun Batang',serif;color:var(--gold);font-weight:700;font-size:.95rem;min-width:2.4em}
+.step-no{font-family:'MaruBuri','Gowun Batang',serif;color:var(--gold);font-weight:700;font-size:.95rem;min-width:2.4em}
 .step div p{font-size:.88rem;color:var(--ink-soft);margin-top:2px}
 .step div strong{font-size:.95rem}
 
@@ -145,7 +146,7 @@ blockquote{font-family:'Gowun Batang',serif;font-size:1.05rem;line-height:1.8;bo
 }
 
 footer{padding:44px 0 32px;border-top:1px solid var(--line);font-size:.76rem;color:var(--ink-soft);line-height:1.9}
-footer .serif{font-family:'Gowun Batang',serif;font-size:.95rem;color:var(--ink);margin-bottom:8px;display:block}
+footer .serif{font-family:'MaruBuri','Gowun Batang',serif;font-size:.95rem;color:var(--ink);margin-bottom:8px;display:block}
 
 /* ── 별도 광고 영역: (주)경건한 ── */
 .divider-note{
@@ -157,14 +158,14 @@ footer .serif{font-family:'Gowun Batang',serif;font-size:.95rem;color:var(--ink)
   display:inline-block;font-size:.68rem;letter-spacing:.24em;font-weight:700;
   border:1px solid #6B6152;color:#A79B84;padding:4px 10px;border-radius:2px;margin-bottom:18px;
 }
-.ad-brand{font-family:'Gowun Batang',serif;font-size:1.6rem;color:#EFE9DA;font-weight:700;line-height:1.4}
+.ad-brand{font-family:'MaruBuri','Gowun Batang',serif;font-size:1.6rem;color:#EFE9DA;font-weight:700;line-height:1.4}
 .ad-co{font-size:.8rem;color:#8E8574;margin-top:8px;letter-spacing:.06em}
 .ad-photo{margin-top:24px;border:1px solid #3A342B;border-radius:var(--radius);overflow:hidden;aspect-ratio:16/12}
 .ad-copy{font-size:.9rem;color:#B8AF9C;margin-top:20px;max-width:46ch}
 .ad-lines{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:22px}
 @media(min-width:600px){.ad-lines{grid-template-columns:repeat(3,1fr)}}
 .ad-line{border:1px solid #3A342B;border-radius:var(--radius);padding:14px 12px;background:#252119}
-.ad-line strong{font-family:'Gowun Batang',serif;font-size:.95rem;color:#E4DCC9;display:block}
+.ad-line strong{font-family:'MaruBuri','Gowun Batang',serif;font-size:.95rem;color:#E4DCC9;display:block}
 .ad-line span{font-size:.74rem;color:#8E8574}
 .ad-cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .ad-cta{display:inline-block;text-align:center;border:1px solid #A79B84;color:#EFE9DA;font-weight:700;font-size:.88rem;padding:13px 22px;border-radius:var(--radius)}
@@ -210,7 +211,7 @@ footer .serif{font-family:'Gowun Batang',serif;font-size:.95rem;color:var(--ink)
 <section class="wrap fade">
   <div class="sec-label">소개 · 하는 일</div>
   <h2>한약국이 하는 네 가지 일</h2>
-  <p class="lead">아빠한약국은 약사법에 따라 한약사가 상담하고 조제하는 한약국입니다. 짓는 데서 끝나지 않고, 드시는 동안과 다 드신 뒤까지 함께 봅니다. 진단·치료가 필요한 경우 의료기관 진료를 먼저 권합니다.</p>
+  <p class="lead">아빠한약국은 약사법에 따라 한약사가 상담하고 조제하는 한약국입니다. 짓는 데서 끝나지 않고, 드시는 동안과 다 드신 뒤까지 함께 봅니다.</p>
   <div class="pillars">
     <div class="pillar">
       <span class="hanja">相談</span><h3>건강 상담</h3>
@@ -218,7 +219,7 @@ footer .serif{font-family:'Gowun Batang',serif;font-size:.95rem;color:var(--ink)
     </div>
     <div class="pillar">
       <span class="hanja">調劑</span><h3>한약 조제</h3>
-      <p>한약사가 한약처방 범위에서 규격 약재로 직접 조제하고, 원내 탕전조제실에서 달입니다.</p>
+      <p>한약사가 한약처방 범위에서 규격 약재로 직접 조제하고, 원내 탕전실에서 달입니다.</p>
     </div>
     <div class="pillar">
       <span class="hanja">服藥指導</span><h3>복약 지도</h3>
@@ -249,21 +250,22 @@ footer .serif{font-family:'Gowun Batang',serif;font-size:.95rem;color:var(--ink)
 
     <div class="area">
       <div class="area-head"><span class="area-no">둘째</span><h3>여성 건강관리</h3></div>
-      <p class="tagline">아이를 데려오셨다가, 본인 이야기를 꺼내시는 분이 많습니다.</p>
-      <div class="area-item"><span class="k">환절기</span><span>계절이 바뀔 때 겪는 컨디션 변화에 대한 상담</span></div>
-      <div class="area-item"><span class="k">중년기</span><span>연령대에 따른 몸의 변화와 생활 관리에 대한 상담</span></div>
-      <div class="area-item"><span class="k">생활 관리</span><span>식사·수면·활동량을 함께 점검하고 조제 여부를 상의</span></div>
+      <p class="tagline">아이 상담에 함께 오셨다가, 본인 이야기를 꺼내시는 분이 많습니다.</p>
+      <div class="area-item"><span class="k">수면·마음</span><span>잠들기 어렵거나 스트레스로 지치신 분의 생활 리듬과 마음 상태를 함께 살피는 상담</span></div>
+      <div class="area-item"><span class="k">갱년기</span><span>갱년기 전후로 달라지는 몸 상태를 듣고 체질에 맞춰 조제를 상의</span></div>
+      <div class="area-item"><span class="k">임신 준비</span><span>아이를 기다리는 분의 몸 상태와 생활 습관을 함께 점검하는 상담</span></div>
+      <div class="area-item"><span class="k">산후 회복</span><span>출산 뒤 땀이 많아지는 등 몸이 예전 같지 않으신 분의 회복 상담</span></div>
+      <div class="area-item"><span class="k">복용 약 확인</span><span>갑상선 약 등 드시는 약이 있으면 먼저 확인하고 함께 조제를 상의</span></div>
     </div>
 
     <div class="area">
       <div class="area-head"><span class="area-no">셋째</span><h3>어르신 건강관리</h3></div>
       <p class="tagline">복용 중인 약이 많을수록, 더 오래 여쭙고 더 신중하게 짓습니다.</p>
-      <div class="area-item"><span class="k">기력 관리</span><span>일상 활동과 식사량을 함께 살피는 상담</span></div>
-      <div class="area-item"><span class="k">병용 확인</span><span>복용 중인 약과 병력을 먼저 확인하고, 필요 시 의료기관 상의를 권유</span></div>
-      <div class="area-item"><span class="k">가족 동반</span><span>보호자와 함께 듣고 가정에서의 관리 방법을 안내</span></div>
+      <div class="area-item"><span class="k">다리 기운</span><span>다리에 힘이 없고 쉽게 지치시는 분의 일상 활동과 식사량을 함께 살피는 상담</span></div>
+      <div class="area-item"><span class="k">잠</span><span>밤잠이 얕거나 자주 깨시는 분의 생활 리듬 상담</span></div>
+      <div class="area-item"><span class="k">보약</span><span>특별히 불편한 곳은 없어도 기력을 챙기고 싶으신 분께 체질에 맞춘 보약 조제</span></div>
+      <div class="area-item"><span class="k">복용 약 확인</span><span>드시는 약과 병력을 먼저 확인하고, 보호자와 함께 들으며 신중하게 짓습니다</span></div>
     </div>
-
-    <p class="focus-note">※ 위 내용은 상담에서 자주 다루는 주제를 안내한 것이며, 특정 질환에 대한 효능·효과를 의미하지 않습니다. 질병의 진단과 치료는 의료기관의 영역입니다.</p>
   </div>
 </section>
 
@@ -294,12 +296,12 @@ footer .serif{font-family:'Gowun Batang',serif;font-size:.95rem;color:var(--ink)
 <!-- 5. 시설 · 조제 -->
 <section class="wrap fade">
   <div class="sec-label">시설 · 조제 과정</div>
-  <h2>상담실에서 듣고,<br>탕전조제실에서 짓습니다</h2>
-  <p class="lead">상담부터 조제, 탕전, 포장까지 한 공간에서 이루어집니다. 약장에 보관하는 모든 약재는 식품의약품안전처 규격품만 사용합니다.</p>
+  <h2>원내 탕전실에서<br>직접 짓고 달입니다</h2>
+  <p class="lead">상담부터 조제, 달임, 포장까지 다른 곳에 맡기지 않고 약국 안에서 한약사가 직접 합니다. 약장에 보관하는 모든 약재는 식품의약품안전처 규격품만 사용합니다.</p>
 
   <figure>
-    <div class="fac-banner"><img src="images/img03.jpg" alt="아빠한약국 탕전조제실의 탕전기와 자동 포장기"></div>
-    <figcaption>탕전조제실 — 조제한 약을 원내에서 달이고 그 자리에서 포장합니다.</figcaption>
+    <div class="fac-banner"><img src="images/img03.jpg" alt="아빠한약국 탕전실의 탕전기와 자동 포장기"></div>
+    <figcaption>탕전실 — 조제한 약을 원내에서 달이고 그 자리에서 포장합니다.</figcaption>
   </figure>
 
   <div class="fac-grid">
@@ -322,9 +324,9 @@ footer .serif{font-family:'Gowun Batang',serif;font-size:.95rem;color:var(--ink)
   <div class="steps">
     <div class="step"><span class="step-no">첫째</span><div><strong>상담과 기록</strong><p>상담실에서 체질·증상·생활을 여쭙고 상담 기록지를 함께 작성합니다.</p></div></div>
     <div class="step"><span class="step-no">둘째</span><div><strong>처방 선정</strong><p>한약사가 한약처방 범위에서 조제 내용을 정하고 설명드립니다.</p></div></div>
-    <div class="step"><span class="step-no">셋째</span><div><strong>계량과 조제</strong><p>약장의 약재를 저울로 계량해 직접 조제합니다.</p></div></div>
-    <div class="step"><span class="step-no">넷째</span><div><strong>탕전과 포장</strong><p>원내 탕전조제실에서 달여 밀봉 포장하고, 보관법을 함께 드립니다.</p></div></div>
-    <div class="step"><span class="step-no">다섯째</span><div><strong>경과 확인</strong><p>복용 중 불편한 점과 다 드신 뒤 상태를 다시 여쭙습니다.</p></div></div>
+    <div class="step"><span class="step-no">셋째</span><div><strong>직접 조제와 달임</strong><p>약장의 약재로 한약사가 직접 조제하고, 원내 탕전실에서 달여 밀봉 포장합니다.</p></div></div>
+    <div class="step"><span class="step-no">넷째</span><div><strong>복약 지도</strong><p>드시는 시간과 보관법, 피할 음식, 함께 드시는 약과의 주의점을 안내합니다.</p></div></div>
+    <div class="step"><span class="step-no">다섯째</span><div><strong>복약 경과 확인</strong><p>드시는 중 불편한 점은 없는지, 다 드신 뒤 상태는 어떤지 다시 여쭙습니다.</p></div></div>
   </div>
 </section>
 
@@ -335,7 +337,7 @@ footer .serif{font-family:'Gowun Batang',serif;font-size:.95rem;color:var(--ink)
   <div class="qa">
     <details>
       <summary>한약국은 한의원과 무엇이 다른가요?</summary>
-      <div class="a">한의원은 한의사가 진료·진단·처방하는 의료기관이고, 한약국은 한약사가 약사법에 따라 한약을 상담·조제하는 약국입니다. 진단이 필요한 경우 의료기관 진료를 먼저 권해 드립니다.</div>
+      <div class="a">한의원은 한의사가 진료·진단·처방하는 의료기관이고, 한약국은 한약사가 약사법에 따라 한약을 상담·조제하는 약국입니다.</div>
     </details>
     <details>
       <summary>상담은 어떻게 진행되나요?</summary>
@@ -351,7 +353,7 @@ footer .serif{font-family:'Gowun Batang',serif;font-size:.95rem;color:var(--ink)
     </details>
   </div>
   <div class="compliance">
-    본 홈페이지의 내용은 일반적인 안내이며 특정 질환에 대한 효능·효과를 보증하지 않습니다. 한약의 효과는 개인의 체질과 상태에 따라 다를 수 있습니다. 질병의 진단과 치료는 의료기관과 상의하시기 바랍니다.
+    한약은 체질과 몸 상태에 따라 맞는 처방이 다르므로, 상담 후 조제합니다.
   </div>
 </section>
 
