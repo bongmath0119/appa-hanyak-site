@@ -66,6 +66,7 @@ section{padding:64px 0;border-top:1px solid var(--line)}
 .sec-label{font-size:.75rem;letter-spacing:.3em;color:var(--gold);font-weight:600;margin-bottom:14px}
 h2{font-family:'MaruBuri','Gowun Batang',serif;font-size:1.5rem;font-weight:700;line-height:1.4;margin-bottom:18px}
 .lead{color:var(--ink-soft);font-size:.95rem;max-width:52ch}
+.motto s{color:#9A968A;font-weight:400;text-decoration-color:var(--seal);text-decoration-thickness:2px}
 .motto{font-family:'MaruBuri','Gowun Batang',serif;font-weight:700;font-size:1.15rem;color:var(--green-deep);border-left:3px solid var(--seal);padding:2px 0 2px 14px;margin:0 0 16px}
 figcaption{font-size:.74rem;color:var(--ink-soft);margin-top:8px}
 
@@ -105,12 +106,11 @@ blockquote{font-family:'MaruBuri','Gowun Batang',serif;font-size:1.05rem;line-he
 
 /* ── 시설 ── */
 .fac-banner{margin-top:28px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;aspect-ratio:21/9}
-.fac-grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:14px}
+.fac-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
 .fac-grid figure div{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
 .fac-grid .tall div{aspect-ratio:4/5}
 .fac-grid .sq{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .fac-grid .sq figure div{aspect-ratio:1/1}
-@media(min-width:600px){.fac-grid{grid-template-columns:1.05fr 1fr;align-items:start}.fac-grid .sq{grid-template-columns:1fr}}
 .steps{margin-top:38px}
 .step{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
 .step-no{font-family:'MaruBuri','Gowun Batang',serif;color:var(--gold);font-weight:700;font-size:.95rem;min-width:2.4em}
@@ -212,7 +212,7 @@ footer .serif{font-family:'MaruBuri','Gowun Batang',serif;font-size:.95rem;color
 <section class="wrap fade">
   <div class="sec-label">소개 · 하는 일</div>
   <h2>한약국이 하는 네 가지 일</h2>
-  <p class="motto">“진료는 의사에게, 한약은 한약사에게.”</p>
+  <p class="motto">“진료는 <s>의사</s> 한의사에게, <s>약</s> 한약은 <s>약사</s> 한약사에게.”</p>
   <p class="lead">아빠한약국은 약사법에 따라 한약사가 상담하고 조제하는 한약국입니다. 약은 지어 드리는 데서 끝나지 않습니다. 드시는 동안 잘 드시고 계신지 살피고, 다 드실 때쯤 드시기 전과 후의 변화를 확인해 다음 처방에 반영합니다. 아빠한약국이 가장 공들이는 부분입니다.</p>
   <div class="pillars">
     <div class="pillar">
@@ -246,7 +246,7 @@ footer .serif{font-family:'MaruBuri','Gowun Batang',serif;font-size:.95rem;color
       <p class="tagline">책상 앞에 오래 앉는 아이들의 몸을 가장 많이 살핍니다.</p>
       <div class="area-item"><span class="k">학기 중</span><span>장시간 학습으로 인한 피로·소화 불편에 대한 생활 관리 상담</span></div>
       <div class="area-item"><span class="k">시험 전</span><span>수면 리듬과 긴장 관리에 대한 상담과 복약 안내</span></div>
-      <div class="area-item"><span class="k">방학 기간</span><span>성장기 식습관 점검과 체질에 맞춘 조제 상담</span></div>
+      <div class="area-item"><span class="k">성장·균형</span><span>성장기 아이의 몸 상태가 고르게 균형을 이루고 있는지 상담으로 살피고, 체질에 맞춰 한약을 조제</span></div>
       <div class="area-item"><span class="k">주말 상담</span><span>토요일 오후·일요일 예약제 — 평일에 시간 내기 어려운 가정을 위해</span></div>
     </div>
 
@@ -255,15 +255,17 @@ footer .serif{font-family:'MaruBuri','Gowun Batang',serif;font-size:.95rem;color
       <p class="tagline">아이 상담에 함께 오셨다가, 본인 이야기를 꺼내시는 분이 많습니다.</p>
       <div class="area-item"><span class="k">수면·마음</span><span>잠들기 어렵거나 스트레스로 지치신 분의 생활 리듬과 마음 상태를 함께 살피는 상담</span></div>
       <div class="area-item"><span class="k">갱년기</span><span>갱년기 전후로 달라지는 몸 상태를 듣고 체질에 맞춰 조제를 상의</span></div>
-      <div class="area-item"><span class="k">난임</span><span>아이를 기다리는 분의 몸 상태와 생활 습관을 함께 살피는 상담</span></div>
-      <div class="area-item"><span class="k">산후 회복</span><span>출산 뒤 땀이 많아지는 등 몸이 예전 같지 않으신 분의 회복 상담</span></div>    </div>
+      <div class="area-item"><span class="k">난임</span><span>아가를 기다리는 분의 몸 상태와 생활 습관을 함께 살피는 상담</span></div>
+      <div class="area-item"><span class="k">산후 회복</span><span>출산 뒤 몸이 예전 같지 않으신 분의 회복 상담</span></div>
+    </div>
 
     <div class="area">
       <div class="area-head"><span class="area-no">셋째</span><h3>어르신 건강관리</h3></div>
       <p class="tagline">복용 중인 약이 많을수록, 더 오래 여쭙고 더 신중하게 짓습니다.</p>
-      <div class="area-item"><span class="k">다리 기운</span><span>다리에 힘이 없고 쉽게 지치시는 분의 일상 활동과 식사량을 함께 살피는 상담</span></div>
+      <div class="area-item"><span class="k">하체 기운</span><span>하체에 힘이 없고 쉽게 지치시는 분의 일상 활동과 식사량을 함께 살피는 상담</span></div>
       <div class="area-item"><span class="k">잠</span><span>밤잠이 얕거나 자주 깨시는 분의 생활 리듬 상담</span></div>
-      <div class="area-item"><span class="k">보약</span><span>특별히 불편한 곳은 없어도 기력을 챙기고 싶으신 분께 체질에 맞춘 보약 조제</span></div>    </div>
+      <div class="area-item"><span class="k">보약</span><span>특별히 불편한 곳은 없어도 기력을 챙기고 싶으신 분께 체질에 맞춘 보약 조제</span></div>
+    </div>
   </div>
 </section>
 
@@ -295,28 +297,19 @@ footer .serif{font-family:'MaruBuri','Gowun Batang',serif;font-size:.95rem;color
 <section class="wrap fade">
   <div class="sec-label">시설 · 조제 과정</div>
   <h2>한약사가 직접 조제하고,<br>직접 달입니다</h2>
-  <p class="lead">상담, 조제, 달임, 포장까지 한약사가 직접 합니다. 식품의약품안전처 GMP 인증 한약재만 사용합니다.</p>
+  <p class="lead">상담, 조제, 달임, 복약 지도, 복약 경과 확인까지 한약사가 직접 합니다. 식품의약품안전처 GMP 인증 한약재만 사용합니다.</p>
 
   <figure>
     <div class="fac-banner"><img src="images/img03.jpg" alt="아빠한약국의 약 달이는 기계와 자동 포장기"></div>
-    <figcaption>조제한 약을 약국 안에서 직접 달이고, 그 자리에서 포장합니다.</figcaption>
   </figure>
 
   <div class="fac-grid">
     <figure class="tall">
       <div><img src="images/img04.jpg" alt="아빠한약국 상담실과 대기 공간"></div>
-      <figcaption>상담실 — 유리 파티션 안에서 일대일로 상담합니다.</figcaption>
     </figure>
-    <div class="sq">
-      <figure>
-        <div><img src="images/img05.jpg" alt="약재 이름이 새겨진 전통 약장 서랍"></div>
-        <figcaption>약장 — 약재별로 나누어 보관합니다.</figcaption>
-      </figure>
-      <figure>
-        <div><img src="images/img06.jpg" alt="약 달이는 기계"></div>
-        <figcaption>달이는 기계 — 온도와 시간을 처방에 맞춰 조절합니다.</figcaption>
-      </figure>
-    </div>
+    <figure class="tall">
+      <div><img src="images/img05.jpg" alt="약재 이름이 새겨진 전통 약장 서랍"></div>
+    </figure>
   </div>
 
   <div class="steps">
@@ -339,15 +332,15 @@ footer .serif{font-family:'MaruBuri','Gowun Batang',serif;font-size:.95rem;color
     </details>
     <details>
       <summary>상담은 어떻게 진행되나요?</summary>
-      <div class="a"><a href="https://m.booking.naver.com/booking/13/bizes/1473783/items/7788114?area=pll&lang=ko&theme=place" target="_blank" rel="noopener" style="text-decoration:underline">네이버 예약</a> 또는 전화(02-6954-0850)로 시간을 정하신 뒤 내방하시면, 상담실에서 체질과 생활 습관에 대해 여쭙습니다. 토요일 오후 2시 이후와 일요일은 예약 상담만 가능합니다.</div>
+      <div class="a"><a href="https://m.booking.naver.com/booking/13/bizes/1473783/items/7788114?area=pll&lang=ko&theme=place" target="_blank" rel="noopener" style="text-decoration:underline">네이버 예약</a> 또는 전화(02-6954-0850)로 시간을 정하신 뒤 내방하시면, 상담실에서 체질과 생활 습관에 대해 여쭙습니다.</div>
     </details>
     <details>
       <summary>복용 중인 양약이 있어도 되나요?</summary>
-      <div class="a">복용 중인 약과 병력을 반드시 알려 주세요. 필요한 경우 처방 의사와의 상의를 먼저 권합니다.</div>
+      <div class="a">복용 중인 약과 과거 병력, 그리고 특이 체질 등은 반드시 먼저 알려 주세요.</div>
     </details>
     <details>
       <summary>다 먹고 나면 다시 와야 하나요?</summary>
-      <div class="a">복용이 끝나면 상태를 여쭙습니다. 전화로도 괜찮고, 들르셔도 좋습니다. 확인 후 조제가 더 필요하지 않다고 판단되면 그렇게 말씀드립니다.</div>
+      <div class="a">복용이 끝날 무렵, 복용 전후의 변화를 여쭙고 경과를 확인합니다. 전화로도 괜찮고, 들르셔도 좋습니다. 확인 후 조제가 더 필요하지 않다고 판단되면 그렇게 말씀드립니다.</div>
     </details>
   </div>
   <div class="compliance">
