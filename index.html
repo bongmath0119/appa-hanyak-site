@@ -142,15 +142,12 @@ blockquote{font-family:'MaruBuri','Gowun Batang',serif;font-size:1.05rem;line-he
 .info-list small{display:block;color:var(--ink-soft);font-size:.8rem;margin-top:2px}
 .info-list a{color:inherit}
 .info-list .nw{white-space:nowrap;font-size:clamp(.8rem,3.6vw,.9rem)}
-.resv{margin-top:22px;padding:16px 18px;border:1.5px solid var(--seal);border-radius:var(--radius);background:#FBF3EF;text-align:center}
-.resv strong{display:block;font-family:'MaruBuri','Gowun Batang',serif;font-size:1.15rem;color:var(--seal);margin-bottom:4px}
-.resv span{font-size:.88rem;color:var(--ink-soft)}
-.book-btn{
-  display:block;margin-top:26px;text-align:center;
-  background:var(--green-deep);color:var(--paper);
-  font-weight:700;font-size:.95rem;letter-spacing:.04em;
-  padding:16px 0;border-radius:var(--radius);
-}
+.resv{margin-top:24px;padding:18px;border:1.5px solid var(--seal);border-radius:var(--radius);background:#FBF3EF;text-align:center}
+.resv strong{display:block;font-family:'MaruBuri','Gowun Batang',serif;font-size:1.2rem;color:var(--seal);margin-bottom:14px}
+.resv-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.resv-btns a{display:block;padding:15px 0;border-radius:var(--radius);font-weight:700;font-size:.95rem;letter-spacing:.04em}
+.resv-btns .tel{background:var(--seal);color:#fff}
+.resv-btns .naver{background:var(--green-deep);color:var(--paper)}
 
 footer{padding:44px 0 32px;border-top:1px solid var(--line);font-size:.76rem;color:var(--ink-soft);line-height:1.9}
 footer .serif{font-family:'MaruBuri','Gowun Batang',serif;font-size:.95rem;color:var(--ink);margin-bottom:8px;display:block}
@@ -356,7 +353,7 @@ footer .serif{font-family:'MaruBuri','Gowun Batang',serif;font-size:.95rem;color
 <!-- 7. 오시는 길 -->
 <section class="wrap fade" id="way">
   <div class="sec-label">오시는 길 · 운영 안내</div>
-  <h2>은마아파트 북문에서<br>오른쪽으로 200m</h2>
+  <h2>대치동 한복판에 있습니다</h2>
   <div class="map-embed">
     <iframe
       src="https://maps.google.com/maps?q=37.4996403,127.064945&z=18&output=embed&hl=ko"
@@ -376,8 +373,7 @@ footer .serif{font-family:'MaruBuri','Gowun Batang',serif;font-size:.95rem;color
     <li><span class="lb">전화</span><span><a href="tel:0269540850">02-6954-0850</a> · <a href="tel:01077480119">010-7748-0119</a></span></li>
     <li><span class="lb">상담 시간</span><span class="nw">평일 10:00–19:00 · 토요일 10:00–14:00</span></li>
   </ul>
-  <div class="resv"><strong>전화 예약 후 상담</strong><span>상담은 예약제로 진행합니다. 방문 전 전화로 예약해 주세요.</span></div>
-  <a class="book-btn" href="https://m.booking.naver.com/booking/13/bizes/1473783/items/7788114?area=pll&lang=ko&theme=place" target="_blank" rel="noopener">네이버 예약하기 →</a>
+  <div class="resv"><strong>상담 예약</strong><div class="resv-btns"><a class="tel" href="tel:0269540850" target="_top">전화 예약</a><a class="naver" href="https://m.booking.naver.com/booking/13/bizes/1473783/items/7788114?area=pll&lang=ko&theme=place" target="_blank" rel="noopener">네이버 예약</a></div></div>
 </section>
 </main>
 
